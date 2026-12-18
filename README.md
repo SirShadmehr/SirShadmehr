@@ -1,3 +1,5 @@
+<div align="center"><img src="./assets/profile-card.svg" alt="Profile card" width="100%" /></div>
+
 <div align="center">
 
 # Hey there! 👋🔥
@@ -16,7 +18,7 @@ Aspiring Machine Learning Engineer | Python Developer | AI Enthusiast
 
 ## 🙋‍♂️ About Me
 
-Hey! I'm Shadmehr (a.k.a. [SirShadmehr](https://github.com/SirShadmehr)), a student from Iran 🇮🇷 passionate about Artificial Intelligence, Machine Learning,.
+Hey! I'm Shadmehr (a.k.a. [SirShadmehr](https://github.com/SirShadmehr)), a student from Iran 🇮🇷 passionate about Artificial Intelligence, Machine Learning, and building useful things.
 
 - 🎓 Student by day, model trainer by night.
 - 🤖 Exploring AI and Machine Learning through hands-on projects.
@@ -25,6 +27,12 @@ Hey! I'm Shadmehr (a.k.a. [SirShadmehr](https://github.com/SirShadmehr)), a stud
 - 🔁 My philosophy: Learn → Build → Ship → Get feedback → Improve → Repeat
 
 > 💡 "Whatever I learn, I turn into something practical right away."
+
+---
+
+## 🖥️ Profile Scan
+
+<div align="center"><img src="./assets/terminal.svg" alt="Terminal style profile scan" width="100%" /></div>
 
 ---
 
@@ -68,6 +76,9 @@ Favorite Tools: Jupyter Notebook 📓, Claude 🤝, ChatGPT 💬
 ## 🚀 Featured Projects
 
 Here are some of my hands-on Machine Learning and Data Science projects. Each project represents something I've learned, built, and improved along the way.
+
+<div align="center"><img src="./assets/projects.svg" alt="Featured projects with live stars" width="100%" /></div>
+
 
 ### 🎬 [Movie Recommendation System](https://github.com/SirShadmehr/movie-recommendation-system)
 
@@ -135,17 +146,38 @@ Learning isn't limited to programming!
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Mission Control
+
+<div align="center"><img src="./assets/signal.svg" alt="Live profile signal" width="100%" /></div>
+
+<div align="center"><img src="./assets/activity.svg" alt="Contribution activity" width="100%" /></div>
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=SirShadmehr&show_icons=true&theme=tokyonight&hide_border=true" alt="Shadmehr's GitHub Stats" />
+### 🏙️ Contribution City
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SirShadmehr&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img src="./profile-3d-contrib/profile-night-green.svg" alt="3D contribution city" width="100%" />
+
+### 🐍 Snack Time
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
+  <img src="./assets/snake.svg" alt="Snake eating my contributions" width="100%" />
+</picture>
 
 <img src="https://streak-stats.demolab.com/?user=SirShadmehr&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
+
+---
+
+## 🏠 My Corner
+
+<div align="center"><img src="./assets/room.svg" alt="Pixel art developer room" width="100%" /></div>
+
+## 📖 This Issue
+
+<div align="center"><img src="./assets/comic.svg" alt="Comic book profile card" width="100%" /></div>
 
 ---
 
