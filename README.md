@@ -16,11 +16,10 @@ Aspiring Machine Learning Engineer | Python Developer | AI Enthusiast
 
 ## 🙋‍♂️ About Me
 
-Hey! I'm Shadmehr (a.k.a. [SirShadmehr](https://github.com/SirShadmehr)), a student from Iran 🇮🇷 passionate about Artificial Intelligence, Machine Learning,.
+Hey! I'm Shadmehr (a.k.a. [SirShadmehr](https://github.com/SirShadmehr)), a student from Iran 🇮🇷 passionate about Artificial Intelligence and Machine Learning, and about turning what I learn into working projects.
 
 - 🎓 Student by day, model trainer by night.
 - 🤖 Exploring AI and Machine Learning through hands-on projects.
-- 🧪 I don't just learn things — I turn what I learn into practical projects.
 - 🤝 I enjoy building things with the help of AI tools. Proud vibe coder!
 - 🔁 My philosophy: Learn → Build → Ship → Get feedback → Improve → Repeat
 
@@ -42,32 +41,30 @@ Currently developing my skills in:
 
 ## 🛠 Tech Stack & Tools
 
-### Languages & Development
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-### Data Science & Machine Learning
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-
-### AI Tools
-
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white)
-
-Favorite Tools: Jupyter Notebook 📓, Claude 🤝, ChatGPT 💬
+| Area | Tools |
+|---|---|
+| 🐍 Language | Python |
+| 📊 Data Analysis | Pandas, NumPy, Matplotlib |
+| 🤖 Machine Learning | Scikit-learn (Pipelines, ColumnTransformer, Cross-Validation), joblib |
+| 💻 Development | Jupyter Notebook, Git, GitHub |
+| 🤝 AI Assistants | Claude, ChatGPT |
 
 ---
 
 ## 🚀 Featured Projects
 
-Here are some of my hands-on Machine Learning and Data Science projects. Each project represents something I've learned, built, and improved along the way.
+Hands-on projects I've built, learned from, and improved along the way.
+
+### 🎓 [Student Performance Prediction](https://github.com/SirShadmehr/student-performance-prediction) — ⭐️ Spotlight
+
+An end-to-end regression project that estimates a student's Performance Index from study-related features, built to be clean and reproducible.
+
+- 🧹 Data quality checks: missing values, duplicates, out-of-range values
+- 🔒 Leakage-safe preprocessing with `ColumnTransformer` + `Pipeline`
+- ⚖️ Mean baseline vs. Linear Regression, Random Forest, and Gradient Boosting
+- 📏 MAE, RMSE, R², 5-fold cross-validation, and model export with `joblib`
+
+Technologies: Python, Pandas, NumPy, Scikit-learn, Matplotlib
 
 ### 🎬 [Movie Recommendation System](https://github.com/SirShadmehr/movie-recommendation-system)
 
@@ -75,17 +72,14 @@ An NLP-based content recommendation system that suggests similar movies using mo
 
 Technologies: Python, Pandas, NLP, CountVectorizer, Cosine Similarity
 
-### 🛍 [Mall Customer Segmentation](https://github.com/SirShadmehr/mall-customer-segmentation)
+### 🛍 Customer Segmentation (K-Means)
 
-A customer segmentation project using exploratory data analysis and K-Means clustering to discover customer groups based on income and spending behavior.
+Unsupervised learning projects that group customers by behavior, in two versions:
+
+- [Mall Customer Segmentation](https://github.com/SirShadmehr/mall-customer-segmentation): EDA and clustering on income and spending behavior
+- [Customer Segmentation with K-Means](https://github.com/SirShadmehr/customer-segmentation-kmeans): feature scaling, cluster selection, and Silhouette Score evaluation
 
 Technologies: Python, Pandas, Scikit-learn, K-Means
-
-### 📊 [Customer Segmentation with K-Means](https://github.com/SirShadmehr/customer-segmentation-kmeans)
-
-An unsupervised learning project exploring customer groups through data preprocessing, feature scaling, cluster selection, and evaluation.
-
-Technologies: Python, Pandas, Scikit-learn, K-Means, Silhouette Score
 
 ### 💰 [Adult Income Classification](https://github.com/SirShadmehr/adult-income-classification)
 A classification project focused on predicting whether an individual earns more than $50K annually, with model comparison, threshold tuning, and evaluation.
@@ -115,23 +109,7 @@ Technologies: Python, Scikit-learn, SVM, Machine Learning
 
 ## 🌱 Beyond Coding
 
-Learning isn't limited to programming!
-
-- 🇬🇧 English: Two Oxford units a day + shadowing practice.
-- 🇷🇺 Russian: Four pages a day. Здравствуйте, world! 👋
-- ♟ Chess: Studying strategies and trying not to blunder my queen.
-- 📚 Reading: Exploring books and new ideas.
-- 🎨 Drawing & Photography: Developing my creative side.
-
----
-
-## 🎉 Fun Facts
-
-- 📸 I'm a photographer, so yes, I'll probably ask you to move two steps left for better lighting.
-- 🤖 I run an Instagram page created with the help of AI.
-- ♟ I study chess every day, and my queen still occasionally disappears.
-- 🗣 I'm learning two languages simultaneously. My brain has a lot of tabs open.
-- 🎨 I enjoy AI, photography, chess, drawing, reading, and building things.
+📸 Photography & drawing · ♟ Chess (my queen still occasionally disappears) · 🇬🇧 English & 🇷🇺 Russian · 📚 Reading
 
 ---
 
@@ -139,11 +117,12 @@ Learning isn't limited to programming!
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=SirShadmehr&show_icons=true&theme=tokyonight&hide_border=true" alt="Shadmehr's GitHub Stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SirShadmehr&theme=tokyonight" alt="Shadmehr's GitHub profile summary" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SirShadmehr&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SirShadmehr&theme=tokyonight" alt="Shadmehr's GitHub stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SirShadmehr&theme=tokyonight" alt="Top languages by repository" />
 
-<img src="https://streak-stats.demolab.com/?user=SirShadmehr&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=SirShadmehr&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
 
